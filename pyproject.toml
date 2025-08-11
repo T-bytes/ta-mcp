@@ -1,0 +1,21 @@
+[project]
+name = "ta-mcp"
+version = "0.1.0"
+description = "MCP server for Technical Analysis library (ta-lib)."
+readme = "README.md"
+license = "BSD-2-Clause"
+authors = [ {name = "Trevor Sands", email = "trevor@bitshift.software"} ]
+
+# Dependencies
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.11.0",
+    "ta-lib>=0.6.0",
+    "polars>=1.32.0"
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.0",
+    "pytest-cov>=6.2.0",
+]
